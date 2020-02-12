@@ -1,4 +1,4 @@
 ## Project Workflow
 1. `git pull` 로 현재 master branch 내용 로컬 저장소로 가져오기.
 2. `git checkout -b '브랜치명'`으로 작업할 기능 브랜치 생성.
-3. 작업 완료 후, push `git push origin/'브랜치명'` -> merge -> delete branch
+3. 작업 완료 후, push `git push origin '브랜치명'` -> merge -> delete branch
