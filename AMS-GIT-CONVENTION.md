@@ -7,7 +7,7 @@
 2. `git rm [파일명] --cached`
 3. `git status`로 Unmerged paths가 없어졌는지 확인
 4. `git add * -> commit -> push origin [브랜치명]` -> merge -> delete branch
-
+5. `git checkout master` -> `git pull` 이후 제대로 머지됐는지 확인
 ## Project Convention
 |파일명|Java Code|SQL|
 |------|---|---|
