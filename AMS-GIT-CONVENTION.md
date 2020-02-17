@@ -14,7 +14,7 @@
 ### 팀원이 이미 merge 했을 때 (작업한 부분 겹칠 때)
 1. `master` 브랜치로 이동한 뒤 `git pull` / `git push`에서 충돌난 [파일명] 확인
 2. `git status`로 [파일명]확인후, `use "git [명령어] <file>..."`의 명령어로 해결
-3. `git pull` 이후 git checkout -b [브랜치명] 이후 add , commit, push , merge
+3. `git pull` 이후 `git checkout -b [브랜치명]`으로 브랜치 생성후 add , commit, push , merge
 
 ## Project Convention
 |파일명|Java Code|SQL|
