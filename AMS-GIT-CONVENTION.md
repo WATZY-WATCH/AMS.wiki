@@ -10,6 +10,12 @@
 3. `git status`로 Unmerged paths가 없어졌는지 확인
 4. `git add * -> commit -> push origin [브랜치명]` -> merge -> delete branch
 5. `git checkout master` -> `git pull` 이후 제대로 머지됐는지 확인
+
+### 팀원이 이미 merge 했을 때 (작업한 부분 겹칠 때)
+1. `master` 브랜치로 이동한 뒤 `git pull` / `git push`에서 충돌난 [파일명] 확인
+2. `git status`로 [파일명]확인후, `use "git [명령어] <file>..."`의 명령어로 해결
+3. `git pull` 이후 git checkout -b [브랜치명] 이후 add , commit, push , merge
+
 ## Project Convention
 |파일명|Java Code|SQL|
 |------|---|---|
